@@ -1,35 +1,36 @@
 {
-  "generated_at": "2026-12-04T07:47:27+00:00",
-  "run_index": 15893,
+  "generated_at": "2026-12-04T08:02:57+00:00",
+  "run_index": 15894,
   "elapsed_seconds": 0.0,
-  "candidates_checked": 18867,
-  "working": 1002,
-  "https_capable": 244,
+  "candidates_checked": 18953,
+  "working": 1342,
+  "https_capable": 462,
   "by_protocol": {
-    "http": 380,
-    "socks4": 302,
-    "socks5": 320
+    "http": 710,
+    "socks4": 313,
+    "socks5": 319
   },
   "by_anonymity": {
-    "elite": 727,
-    "unknown": 275
+    "elite": 946,
+    "unknown": 395,
+    "anonymous": 1
   },
-  "countries": 62,
-  "fastest_ms": 52.5,
+  "countries": 80,
+  "fastest_ms": 55.8,
   "top_ranked": {
     "proxy": "45.77.108.57:1080",
     "protocol": "socks5",
-    "latency_ms": 52.5,
+    "latency_ms": 249.6,
     "country": "United States",
     "country_code": "US",
     "exit_ip": "45.77.108.57",
     "https": true,
     "anonymity": "elite",
-    "checked_at": "2026-12-04T07:46:06+00:00",
-    "ema_latency_ms": 171.4,
+    "checked_at": "2026-12-04T08:01:41+00:00",
+    "ema_latency_ms": 194.9,
     "uptime": 1.0,
-    "working_count": 11,
-    "runs_observed": 11,
-    "score": 100.0
+    "working_count": 12,
+    "runs_observed": 12,
+    "score": 98.76
   }
 }
