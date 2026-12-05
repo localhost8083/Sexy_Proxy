@@ -1,452 +1,470 @@
 {
   "GB": {
     "country": "United Kingdom",
-    "count": 379,
-    "fastest_ms": 306.6,
-    "top": "http://18.135.96.241:80"
+    "count": 369,
+    "fastest_ms": 325.0,
+    "top": "socks4://192.252.210.233:4145"
   },
   "US": {
     "country": "United States",
-    "count": 205,
-    "fastest_ms": 71.3,
-    "top": "http://108.170.31.121:3128"
+    "count": 218,
+    "fastest_ms": 48.9,
+    "top": "socks5://45.77.108.57:1080"
   },
   "ID": {
     "country": "Indonesia",
-    "count": 128,
-    "fastest_ms": 528.9,
-    "top": "http://103.193.144.101:8080"
-  },
-  "MX": {
-    "country": "Mexico",
-    "count": 33,
-    "fastest_ms": 190.1,
-    "top": "http://38.210.201.144:999"
-  },
-  "PH": {
-    "country": "Philippines",
-    "count": 30,
-    "fastest_ms": 558.1,
-    "top": "http://165.101.102.27:8083"
+    "count": 108,
+    "fastest_ms": 567.6,
+    "top": "socks4://103.61.116.138:5678"
   },
   "VN": {
     "country": "Vietnam",
-    "count": 30,
-    "fastest_ms": 576.6,
-    "top": "socks4://171.249.163.170:1080"
-  },
-  "IN": {
-    "country": "India",
-    "count": 26,
-    "fastest_ms": 785.8,
-    "top": "socks4://45.116.230.79:4673"
-  },
-  "TH": {
-    "country": "Thailand",
-    "count": 22,
-    "fastest_ms": 603.0,
-    "top": "socks4://119.63.95.3:4153"
-  },
-  "NL": {
-    "country": "The Netherlands",
-    "count": 19,
-    "fastest_ms": 259.2,
-    "top": "http://145.220.227.24:8080"
+    "count": 44,
+    "fastest_ms": 702.6,
+    "top": "http://27.69.70.18:2106"
   },
   "BR": {
     "country": "Brazil",
-    "count": 16,
-    "fastest_ms": 656.5,
-    "top": "socks4://186.248.87.172:5678"
+    "count": 26,
+    "fastest_ms": 678.1,
+    "top": "http://200.165.99.86:8080"
   },
-  "CO": {
-    "country": "Colombia",
+  "NL": {
+    "country": "The Netherlands",
+    "count": 23,
+    "fastest_ms": 256.8,
+    "top": "http://145.220.227.28:8080"
+  },
+  "TH": {
+    "country": "Thailand",
+    "count": 21,
+    "fastest_ms": 717.6,
+    "top": "socks4://101.109.245.200:4153"
+  },
+  "SG": {
+    "country": "Singapore",
+    "count": 21,
+    "fastest_ms": 904.3,
+    "top": "socks5://45.74.31.46:8819"
+  },
+  "PH": {
+    "country": "Philippines",
+    "count": 20,
+    "fastest_ms": 673.7,
+    "top": "http://124.83.116.153:8081"
+  },
+  "IN": {
+    "country": "India",
+    "count": 20,
+    "fastest_ms": 720.5,
+    "top": "socks4://103.60.136.129:4153"
+  },
+  "TR": {
+    "country": "T\u00fcrkiye",
+    "count": 19,
+    "fastest_ms": 503.7,
+    "top": "http://188.132.222.141:8080"
+  },
+  "BD": {
+    "country": "Bangladesh",
     "count": 15,
-    "fastest_ms": 368.4,
-    "top": "http://138.121.15.230:999"
+    "fastest_ms": 719.0,
+    "top": "socks4://103.173.100.213:1080"
   },
   "HK": {
     "country": "Hong Kong",
     "count": 14,
-    "fastest_ms": 428.4,
+    "fastest_ms": 431.6,
     "top": "http://45.133.73.12:8080"
-  },
-  "BD": {
-    "country": "Bangladesh",
-    "count": 14,
-    "fastest_ms": 747.5,
-    "top": "socks4://165.99.90.2:1080"
-  },
-  "VE": {
-    "country": "Venezuela",
-    "count": 13,
-    "fastest_ms": 406.6,
-    "top": "http://138.59.10.112:999"
-  },
-  "TR": {
-    "country": "Turkey",
-    "count": 13,
-    "fastest_ms": 670.9,
-    "top": "http://191.44.125.66:8080"
-  },
-  "FR": {
-    "country": "France",
-    "count": 13,
-    "fastest_ms": 831.2,
-    "top": "socks5://45.74.31.40:9122"
-  },
-  "EC": {
-    "country": "Ecuador",
-    "count": 12,
-    "fastest_ms": 498.2,
-    "top": "http://45.190.87.196:999"
-  },
-  "SG": {
-    "country": "Singapore",
-    "count": 12,
-    "fastest_ms": 508.0,
-    "top": "http://168.107.86.167:8888"
-  },
-  "PK": {
-    "country": "Pakistan",
-    "count": 10,
-    "fastest_ms": 1125.6,
-    "top": "socks4://160.30.104.170:1080"
-  },
-  "CN": {
-    "country": "China",
-    "count": 9,
-    "fastest_ms": 879.4,
-    "top": "http://101.251.204.174:8080"
-  },
-  "CA": {
-    "country": "Canada",
-    "count": 8,
-    "fastest_ms": 73.0,
-    "top": "socks5://35.183.6.7:105"
-  },
-  "DE": {
-    "country": "Denmark",
-    "count": 8,
-    "fastest_ms": 358.8,
-    "top": "http://18.157.159.247:8079"
-  },
-  "JP": {
-    "country": "Japan",
-    "count": 8,
-    "fastest_ms": 535.9,
-    "top": "socks5://101.36.104.46:10808"
   },
   "AR": {
     "country": "Argentina",
-    "count": 8,
-    "fastest_ms": 882.0,
-    "top": "socks4://190.182.137.250:1085"
+    "count": 13,
+    "fastest_ms": 881.0,
+    "top": "socks4://190.220.1.173:35376"
   },
-  "NP": {
-    "country": "Nepal",
+  "MX": {
+    "country": "Mexico",
+    "count": 12,
+    "fastest_ms": 265.8,
+    "top": "socks4://189.202.204.53:1080"
+  },
+  "DE": {
+    "country": "Germany",
+    "count": 12,
+    "fastest_ms": 388.2,
+    "top": "socks4://46.232.249.209:40001"
+  },
+  "CO": {
+    "country": "Colombia",
+    "count": 11,
+    "fastest_ms": 450.3,
+    "top": "socks4://186.1.182.194:4153"
+  },
+  "FR": {
+    "country": "France",
+    "count": 11,
+    "fastest_ms": 519.6,
+    "top": "socks4://95.178.108.189:5678"
+  },
+  "PK": {
+    "country": "Pakistan",
+    "count": 11,
+    "fastest_ms": 1132.6,
+    "top": "socks4://103.31.103.71:1080"
+  },
+  "JP": {
+    "country": "Japan",
+    "count": 9,
+    "fastest_ms": 309.5,
+    "top": "http://15.152.38.117:48871"
+  },
+  "CM": {
+    "country": "Cameroon",
     "count": 8,
-    "fastest_ms": 912.4,
-    "top": "socks4://182.93.75.162:1080"
+    "fastest_ms": 872.6,
+    "top": "http://102.244.78.61:8086"
   },
   "KH": {
     "country": "Cambodia",
     "count": 7,
-    "fastest_ms": 721.7,
-    "top": "socks4://202.178.114.61:4145"
-  },
-  "CM": {
-    "country": "Cameroon",
-    "count": 7,
-    "fastest_ms": 882.3,
-    "top": "http://102.244.78.61:8081"
-  },
-  "PE": {
-    "country": "Peru",
-    "count": 5,
-    "fastest_ms": 527.2,
-    "top": "http://177.53.153.171:999"
-  },
-  "SY": {
-    "country": "Syria",
-    "count": 5,
-    "fastest_ms": 535.8,
-    "top": "socks4://82.137.245.41:1080"
+    "fastest_ms": 641.1,
+    "top": "socks4://202.84.76.190:5678"
   },
   "KE": {
     "country": "Kenya",
-    "count": 5,
-    "fastest_ms": 918.2,
-    "top": "http://102.208.166.30:8082"
+    "count": 7,
+    "fastest_ms": 910.0,
+    "top": "socks4://102.0.10.154:1080"
   },
-  "ZA": {
-    "country": "South Africa",
+  "VE": {
+    "country": "Venezuela",
+    "count": 7,
+    "fastest_ms": 1032.1,
+    "top": "http://38.255.25.36:999"
+  },
+  "BG": {
+    "country": "Bulgaria",
+    "count": 6,
+    "fastest_ms": 504.9,
+    "top": "socks4://78.128.124.108:5678"
+  },
+  "KR": {
+    "country": "South Korea",
+    "count": 6,
+    "fastest_ms": 582.3,
+    "top": "socks4://121.139.218.165:43295"
+  },
+  "IR": {
+    "country": "Iran",
+    "count": 6,
+    "fastest_ms": 661.7,
+    "top": "socks4://93.118.135.176:1080"
+  },
+  "NP": {
+    "country": "Nepal",
+    "count": 6,
+    "fastest_ms": 940.0,
+    "top": "socks4://202.79.35.12:1080"
+  },
+  "IE": {
+    "country": "Ireland",
     "count": 5,
-    "fastest_ms": 924.9,
-    "top": "socks4://105.27.180.194:1080"
+    "fastest_ms": 213.8,
+    "top": "http://108.131.152.118:52719"
+  },
+  "CA": {
+    "country": "Canada",
+    "count": 5,
+    "fastest_ms": 242.4,
+    "top": "socks5://35.183.6.7:105"
+  },
+  "EG": {
+    "country": "Egypt",
+    "count": 5,
+    "fastest_ms": 595.4,
+    "top": "http://217.52.247.89:1976"
+  },
+  "UA": {
+    "country": "Ukraine",
+    "count": 5,
+    "fastest_ms": 939.6,
+    "top": "socks5://91.225.109.154:1080"
+  },
+  "CN": {
+    "country": "China",
+    "count": 5,
+    "fastest_ms": 1375.0,
+    "top": "socks4://60.217.64.237:35292"
+  },
+  "EC": {
+    "country": "Ecuador",
+    "count": 4,
+    "fastest_ms": 483.2,
+    "top": "socks4://45.238.57.1:3629"
   },
   "DO": {
     "country": "Dominican Republic",
     "count": 4,
-    "fastest_ms": 303.8,
-    "top": "http://148.222.136.64:999"
-  },
-  "MY": {
-    "country": "Malaysia",
-    "count": 4,
-    "fastest_ms": 511.3,
-    "top": "http://47.254.213.60:1082"
-  },
-  "EG": {
-    "country": "Egypt",
-    "count": 4,
-    "fastest_ms": 526.0,
-    "top": "http://217.52.247.89:1976"
-  },
-  "BG": {
-    "country": "Bulgaria",
-    "count": 4,
-    "fastest_ms": 626.1,
-    "top": "socks4://93.183.175.6:5678"
-  },
-  "KR": {
-    "country": "South Korea",
-    "count": 4,
-    "fastest_ms": 643.0,
-    "top": "socks5://43.108.84.178:1080"
-  },
-  "CL": {
-    "country": "Chile",
-    "count": 4,
-    "fastest_ms": 733.3,
-    "top": "socks4://152.231.81.18:1080"
-  },
-  "IR": {
-    "country": "Iran",
-    "count": 4,
-    "fastest_ms": 756.6,
-    "top": "socks4://5.160.103.246:8080"
-  },
-  "UA": {
-    "country": "Ukraine",
-    "count": 4,
-    "fastest_ms": 986.2,
-    "top": "socks5://37.53.90.82:12542"
-  },
-  "SE": {
-    "country": "Sweden",
-    "count": 3,
-    "fastest_ms": 527.9,
-    "top": "http://37.247.58.246:8888"
-  },
-  "IQ": {
-    "country": "Iraq",
-    "count": 3,
-    "fastest_ms": 860.2,
-    "top": "socks4://185.95.186.165:48293"
-  },
-  "UG": {
-    "country": "Uganda",
-    "count": 3,
-    "fastest_ms": 1290.5,
-    "top": "socks4://196.0.111.194:48009"
-  },
-  "PA": {
-    "country": "Panama",
-    "count": 2,
-    "fastest_ms": 374.4,
-    "top": "socks4://200.108.50.254:4145"
-  },
-  "ES": {
-    "country": "Spain",
-    "count": 2,
-    "fastest_ms": 520.3,
-    "top": "socks4://84.236.185.247:61710"
-  },
-  "RO": {
-    "country": "Romania",
-    "count": 2,
-    "fastest_ms": 575.7,
-    "top": "socks4://81.12.157.98:5678"
-  },
-  "LY": {
-    "country": "Libya",
-    "count": 2,
-    "fastest_ms": 604.4,
-    "top": "socks4://165.16.99.209:1080"
+    "fastest_ms": 1262.7,
+    "top": "http://38.188.247.12:999"
   },
   "IT": {
     "country": "Italy",
-    "count": 2,
-    "fastest_ms": 723.7,
+    "count": 3,
+    "fastest_ms": 634.4,
     "top": "socks5://79.19.165.134:1080"
   },
-  "PL": {
-    "country": "Poland",
-    "count": 2,
-    "fastest_ms": 725.9,
-    "top": "socks4://89.186.8.107:1080"
+  "CL": {
+    "country": "Chile",
+    "count": 3,
+    "fastest_ms": 714.1,
+    "top": "socks4://190.13.147.241:5678"
+  },
+  "SY": {
+    "country": "Syria",
+    "count": 3,
+    "fastest_ms": 2800.3,
+    "top": "http://89.43.134.10:8080"
   },
   "HN": {
     "country": "Honduras",
     "count": 2,
-    "fastest_ms": 1705.2,
-    "top": "http://190.61.37.142:999"
+    "fastest_ms": 333.0,
+    "top": "socks4://181.115.75.102:5678"
   },
-  "PR": {
-    "country": "Puerto Rico",
-    "count": 1,
-    "fastest_ms": 328.2,
-    "top": "http://192.203.0.198:999"
+  "MY": {
+    "country": "Malaysia",
+    "count": 2,
+    "fastest_ms": 574.2,
+    "top": "http://47.254.213.60:1082"
   },
-  "LB": {
-    "country": "Lebanon",
-    "count": 1,
-    "fastest_ms": 512.8,
-    "top": "socks4://185.114.89.74:1080"
+  "PL": {
+    "country": "Poland",
+    "count": 2,
+    "fastest_ms": 685.5,
+    "top": "socks4://91.211.100.35:44744"
   },
-  "HU": {
-    "country": "Hungary",
-    "count": 1,
-    "fastest_ms": 521.9,
-    "top": "socks4://46.107.230.122:1080"
-  },
-  "LV": {
-    "country": "Latvia",
-    "count": 1,
-    "fastest_ms": 583.0,
-    "top": "socks4://159.148.146.65:5678"
-  },
-  "GT": {
-    "country": "Guatemala",
-    "count": 1,
-    "fastest_ms": 584.2,
-    "top": "http://181.119.109.10:999"
-  },
-  "AU": {
-    "country": "Australia",
-    "count": 1,
-    "fastest_ms": 609.7,
-    "top": "http://159.196.182.72:8080"
-  },
-  "TW": {
-    "country": "Taiwan",
-    "count": 1,
-    "fastest_ms": 620.8,
-    "top": "socks4://125.228.94.199:4145"
-  },
-  "AT": {
-    "country": "Austria",
-    "count": 1,
-    "fastest_ms": 654.4,
-    "top": "socks5://176.9.107.170:1083"
+  "GE": {
+    "country": "Georgia",
+    "count": 2,
+    "fastest_ms": 701.1,
+    "top": "socks4://85.117.32.166:4153"
   },
   "AM": {
     "country": "Armenia",
-    "count": 1,
-    "fastest_ms": 662.5,
-    "top": "socks4://185.215.53.201:3629"
+    "count": 2,
+    "fastest_ms": 731.5,
+    "top": "socks4://130.193.123.34:5678"
+  },
+  "PE": {
+    "country": "Peru",
+    "count": 2,
+    "fastest_ms": 1202.7,
+    "top": "http://64.76.73.131:999"
+  },
+  "AU": {
+    "country": "Australia",
+    "count": 2,
+    "fastest_ms": 1701.2,
+    "top": "socks5://65.21.252.66:10814"
+  },
+  "PY": {
+    "country": "Paraguay",
+    "count": 2,
+    "fastest_ms": 1835.3,
+    "top": "socks4://179.189.219.98:4145"
   },
   "FI": {
     "country": "Finland",
     "count": 1,
-    "fastest_ms": 707.8,
+    "fastest_ms": 429.4,
     "top": "http://185.247.141.86:3128"
   },
-  "LT": {
-    "country": "Lithuania",
+  "AT": {
+    "country": "Austria",
     "count": 1,
-    "fastest_ms": 746.9,
-    "top": "socks4://81.7.112.174:4145"
+    "fastest_ms": 513.1,
+    "top": "socks5://176.9.107.170:1083"
   },
-  "BF": {
-    "country": "Burkina Faso",
+  "RO": {
+    "country": "Romania",
     "count": 1,
-    "fastest_ms": 905.1,
-    "top": "socks4://41.223.234.116:37259"
+    "fastest_ms": 534.5,
+    "top": "socks4://81.12.157.98:5678"
   },
-  "MN": {
-    "country": "Mongolia",
+  "CY": {
+    "country": "Cyprus",
     "count": 1,
-    "fastest_ms": 1034.0,
-    "top": "socks4://180.149.95.214:4153"
+    "fastest_ms": 633.7,
+    "top": "socks4://212.31.100.138:4153"
   },
-  "NZ": {
-    "country": "New Zealand",
+  "HU": {
+    "country": "Hungary",
     "count": 1,
-    "fastest_ms": 1113.9,
-    "top": "socks5://202.74.203.17:1080"
+    "fastest_ms": 648.9,
+    "top": "socks4://46.107.230.122:1080"
   },
-  "MM": {
-    "country": "Myanmar",
+  "UY": {
+    "country": "Uruguay",
     "count": 1,
-    "fastest_ms": 1258.9,
-    "top": "socks5://103.233.207.34:1080"
-  },
-  "CZ": {
-    "country": "Czechia",
-    "count": 1,
-    "fastest_ms": 1282.5,
-    "top": "socks5://95.216.8.124:1088"
+    "fastest_ms": 729.8,
+    "top": "socks4://179.27.86.36:4153"
   },
   "BY": {
     "country": "Belarus",
     "count": 1,
-    "fastest_ms": 1311.7,
+    "fastest_ms": 735.2,
     "top": "socks4://31.130.204.250:10808"
   },
-  "PT": {
-    "country": "Portugal",
+  "AL": {
+    "country": "Albania",
     "count": 1,
-    "fastest_ms": 1405.1,
-    "top": "socks5://49.13.22.249:10813"
+    "fastest_ms": 786.9,
+    "top": "socks4://37.26.86.206:4145"
+  },
+  "DK": {
+    "country": "Denmark",
+    "count": 1,
+    "fastest_ms": 936.3,
+    "top": "socks4://49.13.150.79:9050"
   },
   "UZ": {
     "country": "Uzbekistan",
     "count": 1,
-    "fastest_ms": 1669.3,
+    "fastest_ms": 1020.6,
     "top": "http://93.188.80.28:3128"
   },
-  "AE": {
-    "country": "United Arab Emirates",
+  "GR": {
+    "country": "Greece",
     "count": 1,
-    "fastest_ms": 1800.2,
-    "top": "socks5://111.119.162.248:10915"
+    "fastest_ms": 1106.9,
+    "top": "socks5://84.205.229.213:8080"
   },
-  "CD": {
-    "country": "Democratic Republic of the Congo",
+  "BI": {
+    "country": "Burundi",
     "count": 1,
-    "fastest_ms": 1832.7,
-    "top": "socks5://217.171.94.166:1081"
+    "fastest_ms": 1110.1,
+    "top": "socks4://197.157.192.168:1080"
   },
-  "RS": {
-    "country": "Serbia",
+  "CZ": {
+    "country": "Czechia",
     "count": 1,
-    "fastest_ms": 2812.2,
-    "top": "socks4://109.245.110.145:4145"
+    "fastest_ms": 1259.9,
+    "top": "socks5://95.216.8.124:1088"
   },
-  "NG": {
-    "country": "Nigeria",
+  "ZA": {
+    "country": "South Africa",
     "count": 1,
-    "fastest_ms": 2831.7,
-    "top": "socks5://102.69.146.59:7080"
-  },
-  "GQ": {
-    "country": "Equatorial Guinea",
-    "count": 1,
-    "fastest_ms": 3329.1,
-    "top": "http://102.164.252.150:8080"
-  },
-  "EE": {
-    "country": "Estonia",
-    "count": 1,
-    "fastest_ms": 4119.9,
-    "top": "socks5://65.21.252.66:10808"
+    "fastest_ms": 1304.1,
+    "top": "socks4://105.23.242.198:1080"
   },
   "CH": {
     "country": "Switzerland",
     "count": 1,
-    "fastest_ms": 4355.8,
-    "top": "http://62.220.129.81:8080"
+    "fastest_ms": 1307.2,
+    "top": "http://165.225.66.40:11588"
+  },
+  "CG": {
+    "country": "Republic of the Congo",
+    "count": 1,
+    "fastest_ms": 1316.5,
+    "top": "socks4://102.64.116.121:4145"
+  },
+  "SE": {
+    "country": "Sweden",
+    "count": 1,
+    "fastest_ms": 1431.1,
+    "top": "socks5://171.25.158.95:1080"
+  },
+  "NZ": {
+    "country": "New Zealand",
+    "count": 1,
+    "fastest_ms": 1530.2,
+    "top": "socks5://65.21.252.66:10802"
+  },
+  "CI": {
+    "country": "Ivory Coast",
+    "count": 1,
+    "fastest_ms": 1641.1,
+    "top": "socks4://160.155.90.26:1080"
+  },
+  "LT": {
+    "country": "Lithuania",
+    "count": 1,
+    "fastest_ms": 1739.2,
+    "top": "socks4://93.93.61.153:1080"
+  },
+  "BH": {
+    "country": "Bahrain",
+    "count": 1,
+    "fastest_ms": 1754.3,
+    "top": "socks5://65.21.252.66:10813"
+  },
+  "MM": {
+    "country": "Myanmar",
+    "count": 1,
+    "fastest_ms": 1770.3,
+    "top": "socks4://154.18.220.190:5678"
+  },
+  "ES": {
+    "country": "Spain",
+    "count": 1,
+    "fastest_ms": 1879.8,
+    "top": "http://81.34.115.5:3128"
+  },
+  "PT": {
+    "country": "Portugal",
+    "count": 1,
+    "fastest_ms": 2030.5,
+    "top": "socks5://49.13.22.249:10813"
+  },
+  "LV": {
+    "country": "Latvia",
+    "count": 1,
+    "fastest_ms": 2240.9,
+    "top": "socks5://195.13.182.211:8080"
+  },
+  "GQ": {
+    "country": "Equatorial Guinea",
+    "count": 1,
+    "fastest_ms": 2890.3,
+    "top": "http://102.164.252.150:8080"
+  },
+  "KZ": {
+    "country": "Kazakhstan",
+    "count": 1,
+    "fastest_ms": 3078.7,
+    "top": "socks5://46.235.83.76:1080"
+  },
+  "LY": {
+    "country": "Libya",
+    "count": 1,
+    "fastest_ms": 3558.3,
+    "top": "http://102.38.29.36:8080"
+  },
+  "RS": {
+    "country": "Serbia",
+    "count": 1,
+    "fastest_ms": 3646.8,
+    "top": "http://212.200.223.89:8080"
+  },
+  "TW": {
+    "country": "Taiwan",
+    "count": 1,
+    "fastest_ms": 3740.9,
+    "top": "http://164.52.11.194:18080"
+  },
+  "WS": {
+    "country": "Samoa",
+    "count": 1,
+    "fastest_ms": 4355.4,
+    "top": "socks4://202.87.210.20:57833"
+  },
+  "CD": {
+    "country": "Democratic Republic of the Congo",
+    "count": 1,
+    "fastest_ms": 4467.0,
+    "top": "socks5://217.171.85.178:1080"
   }
 }
