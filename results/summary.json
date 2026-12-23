@@ -1,35 +1,36 @@
 {
-  "generated_at": "2026-12-23T13:17:43+00:00",
-  "run_index": 17737,
+  "generated_at": "2026-12-23T13:33:06+00:00",
+  "run_index": 17738,
   "elapsed_seconds": 0.0,
-  "candidates_checked": 24977,
-  "working": 1061,
-  "https_capable": 275,
+  "candidates_checked": 24622,
+  "working": 1097,
+  "https_capable": 285,
   "by_protocol": {
-    "http": 328,
-    "socks4": 443,
-    "socks5": 290
+    "http": 364,
+    "socks4": 449,
+    "socks5": 284
   },
   "by_anonymity": {
-    "elite": 834,
-    "unknown": 227
+    "elite": 820,
+    "unknown": 276,
+    "anonymous": 1
   },
-  "countries": 77,
-  "fastest_ms": 92.0,
+  "countries": 80,
+  "fastest_ms": 13.1,
   "top_ranked": {
-    "proxy": "181.189.132.74:5678",
-    "protocol": "socks4",
-    "latency_ms": 456.0,
-    "country": "Guatemala",
-    "country_code": "GT",
-    "exit_ip": "181.189.132.74",
+    "proxy": "185.27.144.74:999",
+    "protocol": "http",
+    "latency_ms": 289.7,
+    "country": "Dominican Republic",
+    "country_code": "DO",
+    "exit_ip": "185.27.144.74",
     "https": true,
     "anonymity": "elite",
-    "checked_at": "2026-12-23T13:16:32+00:00",
-    "ema_latency_ms": 456.0,
+    "checked_at": "2026-12-23T13:31:42+00:00",
+    "ema_latency_ms": 289.7,
     "uptime": 1.0,
     "working_count": 1,
     "runs_observed": 1,
-    "score": 97.63
+    "score": 98.16
   }
 }
